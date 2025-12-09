@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makiê Blog - Dicas de Maquiagem e Beleza</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header com Menu Horizontal -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="#">makiê</a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home" class="active">HOME</a></li>
+                    <li><a href="#categorias">CATEGORIAS</a></li>
+                    <li><a href="#sobre">SOBRE A EMPRESA</a></li>
+                    <li><a href="#loja">LOJA OFICIAL</a></li>
+                    <li><a href="#inscricao">INSCREVA-SE</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <button class="search-btn" aria-label="Buscar">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção 1: Hero Slider -->
+    <section id="home" class="hero-section">
+        <div class="hero-slider">
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1920&q=80" alt="Maquiagem Profissional">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1920&q=80" alt="Beleza Natural">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=1920&q=80" alt="Tendências de Make">
+                <div class="slide-overlay"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-text">
+                A MAIORIA DAS PESSOAS ESTÃO CONECTADAS ÀS REDES SOCIAIS E, PRINCIPALMENTE, SE COMUNICAM POR MEIO DELAS. DIVERSOS TIPOS DE CONTEÚDO SÃO PRODUZIDOS – DIARIAMENTE – POR MILHÕES DE PESSOAS AO REDOR DO MUNDO. É POR MEIO DAS REDES SOCIAIS QUE ARTISTAS, INFLUENCIADORES E EMPREENDEDORES, POR EXEMPLO, ...
+            </p>
+        </div>
+        <div class="hero-controls">
+            <div class="results-info">
+                <span class="results-count">108 RESULTADO(S)</span>
+            </div>
+            <button class="btn-ordenar">ORDENAR <i class="fas fa-chevron-down"></i></button>
+            <button class="btn-especificar">ESPECIFICAR <i class="fas fa-sliders-h"></i></button>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Seção 2: Mais Lidos da Semana -->
+    <section id="mais-lidos" class="mais-lidos-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="line"></span>
+                MAIS LIDOS DA SEMANA
+                <span class="line"></span>
+            </h2>
+            <div class="mais-lidos-slider">
+                <button class="slider-btn prev" aria-label="Anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="slider-container">
+                    <div class="slider-track">
+                        <!-- Card 1 -->
+                        <article class="news-card">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400&q=80" alt="Corretivo Colorido">
+                            </div>
+                            <div class="card-content">
+                                <span class="category">PELE</span>
+                                <h3>COMO USAR CORRETIVO COLORIDO NA MAQUIAGEM DA MANEIRA CERTA</h3>
+                                <span class="date">11 DE NOVEMBRO DE 2019</span>
+                            </div>
+                        </article>
+                        <!-- Card 2 -->
+                        <article class="news-card">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=400&q=80" alt="Camuflagem Makiê">
+                            </div>
+                            <div class="card-content">
+                                <span class="category">PELE</span>
+                                <h3>7 MANEIRAS DE USAR A CAMUFLAGEM MAKIÊ</h3>
+                                <span class="date">31 DE JANEIRO DE 2019</span>
+                            </div>
+                        </article>
+                        <!-- Card 3 -->
+                        <article class="news-card">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1522338140262-f46f5913618a?w=400&q=80" alt="Nécessaire">
+                            </div>
+                            <div class="card-content">
+                                <span class="category">LANÇAMENTOS</span>
+                                <h3>MAQUIAGEM PROFISSIONAL EM CASA: 15 ITENS QUE NÃO PODEM FALTAR NA SUA NÉCESSAIRE</h3>
+                                <span class="date">5 DE DEZEMBRO DE 2020</span>
+                            </div>
+                        </article>
+                        <!-- Card 4 -->
+                        <article class="news-card">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1583241800698-e8ab01830a07?w=400&q=80" alt="Olhar Clássico">
+                            </div>
+                            <div class="card-content">
+                                <span class="category">OLHOS</span>
+                                <h3>CONHEÇA A TÉCNICA DE MAKE UP CAPAZ DE GARANTIR UM TOM CLÁSSICO PARA O SEU OLHAR</h3>
+                                <span class="date">15 DE AGOSTO DE 2022</span>
+                            </div>
+                        </article>
+                        <!-- Card 5 -->
+                        <article class="news-card">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=400&q=80" alt="Sobrancelhas">
+                            </div>
+                            <div class="card-content">
+                                <span class="category">SOBRANCELHAS</span>
+                                <h3>SOBRANCELHAS PODEROSAS: TÉCNICAS PARA UM OLHAR MARCANTE</h3>
+                                <span class="date">22 DE NOVEMBRO DE 2019</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <button class="slider-btn next" aria-label="Próximo">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3: Notícias Makiê -->
+    <section id="noticias" class="noticias-section">
+        <div class="container">
+            <h2 class="section-title">NOTÍCIAS MAKIE</h2>
+            <div class="noticias-grid" id="noticias-grid">
+                <!-- As notícias serão carregadas via JavaScript -->
+            </div>
+            <button class="btn-ver-mais" id="btn-ver-mais">VER MAIS</button>
+        </div>
+    </section>
+
+    <!-- Seção 4: Newsletter e Redes Sociais -->
+    <section id="inscricao" class="contato-section">
+        <div class="container">
+            <div class="contato-wrapper">
+                <!-- Fique por Dentro -->
+                <div class="newsletter-box">
+                    <h3 class="box-title">
+                        <span class="line"></span>
+                        FIQUE POR DENTRO
+                        <span class="line"></span>
+                    </h3>
+                    <p class="newsletter-text">
+                        INSCREVA-SE PARA RECEBER ATUALIZAÇÕES EXCLUSIVAS DE CONTEÚDO, DICAS DE MODA E BELEZA!
+                    </p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="text" placeholder="NOME" required>
+                        <input type="email" placeholder="E-MAIL" required>
+                        <button type="submit" class="btn-inscrever">SE INSCREVER</button>
+                    </form>
+                </div>
+                <!-- Redes Sociais -->
+                <div class="social-box">
+                    <h3 class="box-title">
+                        <span class="line"></span>
+                        SIGA NOSSAS REDES SOCIAIS
+                        <span class="line"></span>
+                    </h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                            <span>FACEBOOK</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                            <span>TWITTER</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                            <span>INSTAGRAM</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                            <span>YOUTUBE</span>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-pinterest"></i>
+                            <span>PINTEREST</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Makiê Blog. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
